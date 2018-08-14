@@ -3,7 +3,15 @@
 
 ***
 
+
 ### What is Box-Cox Transformation? What are its significants?
+Normality is an important assumption for many statistical techniques. A Box Cox transformation is a way to transform non-normal dependent variables into a normal shape.
+The Box-Cox transformation of the variable y is also indexed by λ, and is defined as
 
+![Box Cox transformation](https://latex.codecogs.com/gif.latex?%5CLARGE%20y%5E%7B%27%7D_%7B%5Clambda%7D%20%3D%20%5Cfrac%7By%5E%7B%5Clambda%7D%20-%201%7D%7B%5Clambda%7D)
+λ usually takes a value between -2 to +2
 
+**_Reference:_**
+An Analysis of Transformations G. E. P. Box and D. R. Cox Journal of the Royal Statistical Society. Series B (Methodological) Vol. 26, No. 2 (1964), pp. 211-252 
+[https://www.ime.usp.br/~abe/lista/pdfQWaCMboK68.pdf](https://www.ime.usp.br/~abe/lista/pdfQWaCMboK68.pdf)
 ***
