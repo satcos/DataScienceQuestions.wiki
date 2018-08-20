@@ -14,4 +14,6 @@ The Box-Cox transformation of the variable y is also indexed by λ, and is defin
 **_Reference:_**
 An Analysis of Transformations G. E. P. Box and D. R. Cox Journal of the Royal Statistical Society. Series B (Methodological) Vol. 26, No. 2 (1964), pp. 211-252 
 [https://www.ime.usp.br/~abe/lista/pdfQWaCMboK68.pdf](https://www.ime.usp.br/~abe/lista/pdfQWaCMboK68.pdf)
+
 ***
+### Given a random generator that produces a number 1 to 5 uniformly, write a function that produces a number from 1 to 7 uniformly.
