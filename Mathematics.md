@@ -9,6 +9,7 @@ Normality is an important assumption for many statistical techniques. A Box Cox 
 The Box-Cox transformation of the variable y is also indexed by λ, and is defined as
 
 ![Box Cox transformation](https://latex.codecogs.com/gif.latex?%5CLARGE%20y%5E%7B%27%7D_%7B%5Clambda%7D%20%3D%20%5Cfrac%7By%5E%7B%5Clambda%7D%20-%201%7D%7B%5Clambda%7D)
+
 λ usually takes a value between -2 to +2
 
 **_Reference:_**
@@ -17,3 +18,9 @@ An Analysis of Transformations G. E. P. Box and D. R. Cox Journal of the Royal S
 
 ***
 ### Given a random generator that produces a number 1 to 5 uniformly, write a function that produces a number from 1 to 7 uniformly.
+
+Assume randX is the function that generates uniform random numbers from 1 to X
+
+rand7 = (rand5 - 1) / 4 * 6 + 1
+
+Once we have a uniform random number from 0 to 1, it can be scaled to any range by multiplying.
