@@ -1,5 +1,16 @@
 ### Find the minimum number of coins required for a given amount with a given set of coins?
 
+This can be solved using Linear Programming.
+
+Let
+
+d1, d2, . . . dn is the denomination of coins.
+
+c1, c2, . . . cn is the final count of coins
+
+![LP Equation](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Clarge%20%5Cdisplaystyle%20%5Cmathit%7BMinmize%7D%20%5Csum%20%7Bc_%7B1%7D%20&plus;%20c_%7B2%7D%20&plus;%20.%20.%20.%20&plus;%20c_%7Bn%7D%7D%20%5Cnewline%20%5Cmathit%7BSubjected%5C%3Bto%7D%20%5Csum%20%7Bc_1%20*%20d_1%20&plus;%20c_2%20*%20d_2%20&plus;%20.%20.%20.%20&plus;%20c_n%20*%20d_n%7D%20%3D%20TotalValue%20%5Cnewline%20c_i%20%5Cgeqslant%200)
+
+
 
 
 ***
