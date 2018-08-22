@@ -24,3 +24,6 @@ Assume randX is the function that generates uniform random numbers from 1 to X
 rand7 = (rand5 - 1) / 4 * 6 + 1
 
 Once we have a uniform random number from 0 to 1, it can be scaled to any range by multiplying.
+
+***
+### Find the second largest element in a Binary Search Tree
