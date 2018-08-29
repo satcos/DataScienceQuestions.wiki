@@ -27,5 +27,7 @@ Once we have a uniform random number from 0 to 1, it can be scaled to any range 
 
 ***
 ### Find the second largest element in a Binary Search Tree
-
 Do a inorder traversal of the tree, keep track of the previous element. When inorder traversal ends, the previous element is the second largest.
+***
+### What is the significance of log odds?
+***
