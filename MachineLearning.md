@@ -20,3 +20,9 @@ Boosting is sequential where as bagging is parallel.
 
 ### What is cross entropy?
 [Best answer from stackoverflow](https://stackoverflow.com/questions/41990250/what-is-cross-entropy/41990932#41990932)
+***
+
+### Define parametric and non-parametric methods. Give some examples
+Parametric methods have a set of fixed parameters that determine a probability model. Example linear regression, identifying set of slope and intercept is enough to define the regression.
+
+A non parametric model can capture more subtle aspects of the data. It allows more information to pass from the current set of data that is attached to the model at the current state, to be able to predict any future data. The parameters are usually said to be infinite in dimensions and so can express the characteristics in the data much better than parametric models. It has more degrees of freedom and is more flexible. A Gaussian mixture model for example has more flexibility to express the data in form of multiple gaussian distributions.
