@@ -9,5 +9,14 @@ Random Forest use bootstrapping method for training/testing and decision trees f
 When using a boosting technique, We are free to use any algorithm, it could be decision tree, or NN or KNN or SVM. Now lets look at how is training/testing done here. Boosting methods also produce multiple random samples, but it is done more thoughtfully. The subsequent samples depend on weights given to records in the previous sample which did not predict correctly - hence called weak learners. The final prediction is also not a simple average of all 100 predictions, but a weighted average.
 
 [Analytics Vidhya Reference](https://discuss.analyticsvidhya.com/t/what-is-the-fundamental-difference-between-randomforest-and-gradient-boosting-algorithms/2341/2)
-
 ***
+
+### Explain the difference between bagged and boosting models.
+The key difference is in the sampling technique.
+In bagging, uniform random samples with replacement are taken, individual classifier are independent of each other.
+In booting, data points are weighted based on performance of previous classifier on the data point.
+Boosting is sequential where as bagging is parallel.
+***
+
+### What is cross entropy?
+[Best answer from stackoverflow](https://stackoverflow.com/questions/41990250/what-is-cross-entropy/41990932#41990932)
