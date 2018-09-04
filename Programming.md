@@ -1,5 +1,10 @@
 ### What is the computational complexity of finding the most frequent word in a document?
+Answer is N, where N is the size of vocabulary.
 
+Assuming size of vocabulary is limited, we can have a map of size N, with key as word and value as frequency.
+Parse the document, add elements to the map and increment the count.
+Finally parse the map once to find the word with the highest frequency.
+***
 
-
+### Write an algorithm to know if a String is palindrome using Linked list
 ***
