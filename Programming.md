@@ -8,3 +8,14 @@ Finally parse the map once to find the word with the highest frequency.
 
 ### Write an algorithm to know if a String is palindrome using Linked list
 ***
+
+### Swap two integers without using a temporary variable.
+Assume x1 and x2 are the variables
+
+x1 = x1 + x2
+
+x2 = x1 - x2
+
+x1 = x1 - x2
+
+***
