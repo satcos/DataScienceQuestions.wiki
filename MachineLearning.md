@@ -30,3 +30,6 @@ A non parametric model can capture more subtle aspects of the data. It allows mo
 
 ### What is over fitting?
 ***
+
+### What is the degree of freedom for lasso?
+***
