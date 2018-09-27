@@ -37,3 +37,6 @@ A non parametric model can capture more subtle aspects of the data. It allows mo
 
 ### Given an executable of trained logistic regression model, how do you find coefficients? You can run the model with any input and observe the output but can not get the internals.
 ***
+
+### What is RBM and What are it's application?
+***
