@@ -36,7 +36,18 @@ A non parametric model can capture more subtle aspects of the data. It allows mo
 ***
 
 ### Given an executable of trained logistic regression model, how do you find coefficients? You can run the model with any input and observe the output but can not get the internals.
+
+![Logistic Regression Hypothesis](https://www.latex4technics.com/imgtemp/esrdvb-1.png?1538116377)
+
+Logistic Regression Hypothesis is given in the above equation. By setting all values of X to zero except xi element and solve for theta i, repeat the above step for all element of x.
+
 ***
 
 ### What is RBM and What are it's application?
+
+[http://imonad.com/rbm/restricted-boltzmann-machine/](http://imonad.com/rbm/restricted-boltzmann-machine/)
+
+[http://blog.echen.me/2011/07/18/introduction-to-restricted-boltzmann-machines/](http://blog.echen.me/2011/07/18/introduction-to-restricted-boltzmann-machines/)
+
+
 ***
