@@ -31,3 +31,6 @@ Do a inorder traversal of the tree, keep track of the previous element. When ino
 ***
 ### What is the significance of log odds?
 ***
+
+### A fair six-sided die is rolled twice. What is the probability of getting 2 on the first roll and not getting 4 on the second roll?
+***
