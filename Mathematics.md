@@ -33,4 +33,8 @@ Do a inorder traversal of the tree, keep track of the previous element. When ino
 ***
 
 ### A fair six-sided die is rolled twice. What is the probability of getting 2 on the first roll and not getting 4 on the second roll?
+At first it appear complex but only two dices are rolled there are just 36 possibilities. When first condition is applied positive cases reduces to 6, When 2nd condition is applied positive cases further reduce to 5, so final required probability is 5/36.
+***
+
+### There are 100 products and 25 of them are bad. What is the confidence interval?
 ***
