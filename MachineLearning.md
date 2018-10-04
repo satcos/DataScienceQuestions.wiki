@@ -49,5 +49,18 @@ Logistic Regression Hypothesis is given in the above equation. By setting all va
 
 [http://blog.echen.me/2011/07/18/introduction-to-restricted-boltzmann-machines/](http://blog.echen.me/2011/07/18/introduction-to-restricted-boltzmann-machines/)
 
-
 ***
+
+### Let’s suppose we model the Indian map boundary using the following equation: y = f(x) = ax + b, and learn the values of scalars a and b using 100,000 coordinates sampled uniformly from the Indian map boundary. Which of the following problems is our model likely to suffer from?
+1. High bias
+1. High variance
+1. Low entropy
+1. High entropy 
+***
+
+### Consider an A versus B two-class classifier. Recall(A) = 100% implies which of the following: *
+1. Precision(A) < 100% 
+1. Recall(B) = 100% 
+1. Precision(B) < 100% 
+1. None of the above 
+****
