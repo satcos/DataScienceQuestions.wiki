@@ -13,5 +13,9 @@ c1, c2, . . . cn is the final count of coins
 
 ### Parking Lot problem. 
 Mary and Tom park their car in an empty parking lot with n >= 2 consecutive parking spaces (i.e. n spaces in a row, where only one car fits in each space). Mary and Tom pick parking spaces at random; of course, they must each choose a different space. (All pairs of distinct parking spaces are equally likely.) What is the probability that there is at most one empty space between them?
-
 ***
+
+### Four ants are in the corners of a square, one in each corner. Each have two possible direction in which they can walk. What is the probability that ants won't collide with each other?
+Each ant have two possible actions, which leads to a total of 16 (4^2) possible actions.
+If all ants walk in same direction, they won't collide, which can happen in two ways (cw or ccw).
+So probability of not colliding is 2/16
