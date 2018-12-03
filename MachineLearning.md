@@ -37,7 +37,7 @@ A non parametric model can capture more subtle aspects of the data. It allows mo
 
 ### Given an executable of trained logistic regression model, how do you find coefficients? You can run the model with any input and observe the output but can not get the internals.
 
-![Logistic Regression Hypothesis](https://latex.codecogs.com/png.latex?%5Clarge%20h_%5Ctheta%28x%29%20%3D%20%5Cfrac%7B1%7D%7B1%20&plus;%20e%5E%7B%5Csum%7B%5Ctheta_i%20x_i%7D%7D%7D)
+![Logistic Regression Hypothesis](https://latex.codecogs.com/png.latex?%5CLARGE%20h_%5Ctheta%28x%29%20%3D%20%5Cfrac%7B1%7D%7B1%20&plus;%20e%5E%7B%5Csum%7B%5Ctheta_i%20x_i%7D%7D%7D)
 
 Logistic Regression Hypothesis is given in the above equation. By setting all values of X to zero except xi element and solve for theta i, repeat the above step for all element of x.
 
@@ -53,7 +53,7 @@ Logistic Regression Hypothesis is given in the above equation. By setting all va
 
 ### Will it be of any use if PCA is applied to data which is not linearly separable?
 
-***
+
 
 
 
