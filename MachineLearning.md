@@ -51,6 +51,8 @@ Logistic Regression Hypothesis is given in the above equation. By setting all va
 
 ***
 
+### Will it be of any use if PCA is applied to data which is not linearly separable?
+
 ***
 
 
