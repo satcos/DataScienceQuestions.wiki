@@ -28,6 +28,11 @@ So probability of not colliding is 2/16
 What is the probability that the Scholar is ML expert? Use variables when necessary.
 
 P(ML) Probability of a person being ML Expert
+
 P(PhD) Probability of a person having PhD
+
 According to 1st statement P(PhD | ML) is close to one
-Need to Compute P(ML | PhD), using bayes theorem P(ML | PhD)  = P (PhD | ML) * P(ML) / P(PhD)
+
+Need to Compute P(ML | PhD)
+
+Using bayes theorem P(ML | PhD)  = P (PhD | ML) * P(ML) / P(PhD)
