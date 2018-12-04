@@ -19,3 +19,15 @@ Mary and Tom park their car in an empty parking lot with n >= 2 consecutive park
 Each ant have two possible actions, which leads to a total of 16 (4^2) possible actions.
 If all ants walk in same direction, they won't collide, which can happen in two ways (cw or ccw).
 So probability of not colliding is 2/16
+
+### Using the following statements, answer the question
+1. It is common that most of the ML experts are PhDs
+1. In industries ML experts hold various degrees
+1. You are meeting a Scholar with PhD.
+
+What is the probability that the Scholar is ML expert? Use variables when necessary.
+
+P(ML) Probability of a person being ML Expert
+P(PhD) Probability of a person having PhD
+According to 1st statement P(PhD | ML) is close to one
+Need to Compute P(ML | PhD), using bayes theorem P(ML | PhD)  = P (PhD | ML) * P(ML) / P(PhD)
