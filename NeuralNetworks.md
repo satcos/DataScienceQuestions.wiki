@@ -6,3 +6,5 @@
 
 With fully connected layer it will fail even if the resolution changes by 1 pixel. Because at the point of flattening number of nodes expected by fully connected layer will not match.
 ***
+### What is the loss function in AutoEncode?
+***
