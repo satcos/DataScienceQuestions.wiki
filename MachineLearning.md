@@ -22,7 +22,7 @@ In booting, data points are weighted based on performance of previous classifier
 Boosting is sequential where as bagging is parallel.
 ***
 
-### What is cross entropy?
+### What is cross entropy? Information Gain, Gini Index
 [Best answer from stackoverflow](https://stackoverflow.com/questions/41990250/what-is-cross-entropy/41990932#41990932)
 ***
 
