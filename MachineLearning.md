@@ -1,4 +1,8 @@
-### Explain the Assumptions and violations of K-means clustering
+### Explain the Assumptions and violations of k-means clustering
+***
+### Give use cases of k-means and k-medoids
+***
+### How to compute correlation with categorical variables?
 ***
 ### How do you know if one algorithm is better than other?
 In the context of Mathematical algorithms, its space and time complexity can be used to compare the algorithms. In the context of Machine Learning algorithm, its capabilities to model complex decision boundaries can be used to compare.
