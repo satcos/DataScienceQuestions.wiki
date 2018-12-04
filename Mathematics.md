@@ -38,3 +38,4 @@ At first it appear complex but only two dices are rolled there are just 36 possi
 
 ### There are 100 products and 25 of them are bad. What is the confidence interval?
 ***
+### What is Covariance? What is Correlation?
