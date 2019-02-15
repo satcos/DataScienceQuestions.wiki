@@ -60,10 +60,31 @@ Logistic Regression Hypothesis is given in the above equation. By setting all va
 ### What are the assumptions of decision tree?
 ***
 ### How missing values are handled in decision tree?
+The real handling approaches to missing data does not use data point with missing values in the evaluation of a split. However, when child nodes are created and trained, those instances are distributed somehow.
+
+I know about the following approaches to distribute the missing value instances to child nodes:
+
+* all goes to the node which already has the biggest number of instances (CART, is not the primary rule)
+* distribute to all children, but with diminished weights, proportional with the number of instances from each child node (C45 and others)
+* distribute randomly to only one single child node, eventually according with a categorical distribution (I have seen that in various implementations of C45 and CART for a faster running time)
+* build, sort and use surrogates to distribute instances to a child node, where surrogates are input features which resembles best how the test feature send data instances to left or right child node (CART, if that fails, the majority rule is used)
+
+[https://stats.stackexchange.com/a/96458](https://stats.stackexchange.com/a/96458)
+
 ***
-### What is surrogate variable in decision tree ?
+### What is surrogate splits in decision tree ?
 ***
 ### How to compute importance of variable in decision tree?
+Feature importance is calculated as the decrease in node impurity weighted by the probability of reaching that node. The node probability can be calculated by the number of samples that reach the node, divided by the total number of samples. The higher the value the more important the feature.
+
+![Importance Expression](https://cdn-images-1.medium.com/max/800/1*C-bkgMBs4drNVyBb1VJcEQ.png)
+* ni sub(j)= the importance of node j
+* w sub(j) = weighted number of samples reaching node j
+* C sub(j)= the impurity value of node j
+* left(j) = child node from left split on node j
+* right(j) = child node from right split on node j
+
+
 ***
 ### How do you evaluate decision tree result ?
 
