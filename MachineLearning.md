@@ -56,6 +56,16 @@ Logistic Regression Hypothesis is given in the above equation. By setting all va
 ***
 
 ### Will it be of any use if PCA is applied to data which is not linearly separable?
+***
+### What are the assumptions of decision tree?
+***
+### How missing values are handled in decision tree?
+***
+### What is surrogate variable in decision tree ?
+***
+### How to compute importance of variable in decision tree?
+***
+### How do you evaluate decision tree result ?
 
 
 
