@@ -38,4 +38,11 @@ At first it appear complex but only two dices are rolled there are just 36 possi
 
 ### There are 100 products and 25 of them are bad. What is the confidence interval?
 ***
+
 ### What is Covariance? What is Correlation?
+***
+
+### How to estimate the parameters in a uniform distribution for a given data set?
+The parameters a = min(xi) b = max(xi)
+
+A detailed derivation is given here [https://math.stackexchange.com/a/2343976/256094](https://math.stackexchange.com/a/2343976/256094)
