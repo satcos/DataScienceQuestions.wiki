@@ -6,12 +6,15 @@
 1. Low entropy
 1. High entropy 
 
+Answer - High Bias
 
 **Consider an A versus B two-class classifier. Recall(A) = 100% implies which of the following:**
 1. Precision(A) < 100% 
 1. Recall(B) = 100% 
 1. Precision(B) < 100% 
 1. None of the above 
+
+Answer - Precision(A) < 100%
 
 **Normalization is one of the parts of data pre-processing. We do it in order to:**
 1. Features scaling
@@ -25,11 +28,15 @@
 1. It perform well in case of categorical input variables compared to numerical variable(s)
 1. It perform well in case of categorical variable which was not observed in training data set.
 
+Answer - Multi-Class / Prediction, Also, well on Categorical (1 & 3)
+
 **Decision trees have the following properties**
 1. Over-fitting does not occur when decision trees are used
 1. They work well with continuous variables
 1. Type of input data doesn't matter
 1. It's not a parametric method
+
+Answer - Non Parametric, 2-3-4
 
 **k-Means clustering method has the following properties**
 1. Each new element refers to a class based on the distance to this class
@@ -37,11 +44,15 @@
 1. Each element belongs just to one class.
 1. It's a supervised machine learning method
 
+Answer - 2-3
+
 **Support vector machine is used in the following cases**
 1. Binary classification for linear separable classes
 1. Multiple classification for linear separable classes.
 1. Binary classification for classes that are not linear separable.
 1. Finding number of clusters that input points belong to
+
+Answer - 3
 
 **Logistic regression is used in the following cases**
 
@@ -56,11 +67,15 @@
 1. When we make assumption that dependency between input and output data is linear
 1. For linear separable classes detect if input vector belongs to first or to the second class
 
+Answer = 1, 3
+
 **You have two attributes Attribute1 and Attribute2 in a dataset. Attribute2 is always multiple folds larger than Attribute1. What kind of data pre-processing would you apply to ensure that both the attributes are given equal importance by the learning algorithm? Choose all that apply**
 1. Standardization	
 1. Normalization
 1. Min-Max Transformation
 1. Log transformation
+
+Answer 2-3-4
 
 **You are learning a logistic regression model with 1000 attributes. You would like to get a sparse solution for the coefficients. How could you achieve this?**
 1. By Applying PCA
@@ -102,6 +117,8 @@
 1. 10, 51
 1. 9, 57
 
+Answer - 9,57
+
 **Some recommended ways to initialize the weights of a neural network are**
 1. Random initialization
 1. Small Random initialization
@@ -110,9 +127,13 @@
 1. Batch Normalization
 1. Random initialization with variance calibration
 
+Answer - Random
+
 **Some cases where the problem of vanishing gradients could occur are**
 1. Relu activation
 1. CNN
 1. Zero initialization
 1. Sigmoid activation
 1. RNN
+
+Answer - Sigmoid
