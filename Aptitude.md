@@ -50,6 +50,7 @@ Each ant have two possible actions, which leads to a total of 16 (4^2) possible 
 If all ants walk in same direction, they won't collide, which can happen in two ways (cw or ccw).
 So probability of not colliding is 2/16
 
+***
 ### Using the following statements, answer the question
 1. It is common that most of the ML experts are PhDs
 1. In industries ML experts hold various degrees
