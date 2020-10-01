@@ -8,6 +8,8 @@ Welcome to the DataScienceQuestions wiki!
 * [Programming](Programming)
 * [Aptitude](Aptitude)
 * [DataEngineering](DataEngineering)
-* [Assorted Questions in pdf format](DataScienceInterviewQuestions.pdf)
+* 
+
+![Assorted Questions in pdf format](DataScienceInterviewQuestions.pdf)
 
 
