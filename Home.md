@@ -8,6 +8,6 @@ Welcome to the DataScienceQuestions wiki!
 * [Programming](Programming)
 * [Aptitude](Aptitude)
 * [DataEngineering](DataEngineering)
-* [Assorted Questions in pdf format](https://github.com/satcos/DataScienceQuestions/raw/master/DataScience%20Interview%20Questions.pdf)
+* [Assorted Questions in pdf format](../DataScienceInterviewQuestions.pdf)
 
 
