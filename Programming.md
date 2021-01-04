@@ -19,3 +19,6 @@ x2 = x1 - x2
 x1 = x1 - x2
 
 ***
+### Write a program to compute pairwise distance between the columns of a square matrix.
+1. What will be the dimension of the resulting matrix
+2. Give properties of the resulting matrix
