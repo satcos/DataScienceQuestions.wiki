@@ -8,3 +8,5 @@ With fully connected layer it will fail even if the resolution changes by 1 pixe
 ***
 ### What is the loss function in AutoEncode?
 ***
+### what is global average pooling
+https://stats.stackexchange.com/a/308218
