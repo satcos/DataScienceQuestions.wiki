@@ -137,3 +137,15 @@ Answer - Random
 1. RNN
 
 Answer - Sigmoid
+
+**A box contains 731 black balls and 2000 white balls. The following process is to be repeated as long as possible.
+Arbitrarily select two balls from the box. If they are of the same colour, throw them out and put a black ball into the box 
+(enough extra black balls are available to do this). If they are of different colours, place th white ball back into the box and throw the black ball away.  
+Which of the following is correct?**
+
+
+1. The process can be applied indefinitly without any a prior bound
+1. The process will stop with a single white ball in the box
+1. The process will stop with a single black ball in the box
+1. The proccess will stop with the box emplty
+1. None of the above
