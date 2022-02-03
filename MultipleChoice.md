@@ -149,3 +149,25 @@ Which of the following is correct?**
 1. The process will stop with a single black ball in the box
 1. The proccess will stop with the box emplty
 1. None of the above
+
+Answer - The process will stop with a single black ball in the box
+
+**The hour hand and the minute hands of clock meet at noon and again at midnight. In between they meet N times, where N is:**
+1. 6
+1. 11
+1. 12
+1. 13
+1. None of the above
+
+Answer - None of the above - N = 10
+
+**Given 10 tosses of a coin with probability of head = 0.4 and tail = (1- head probabolity). The probability of at least one head is**
+1. (0.4)^10
+1. 1 - (0.4)^10
+1. 1 - (0.6)^10
+1. (0.6)^10
+1. 10(0.4)(0.6)^9
+
+Answer - 1 - (0.6)^10
+
+
