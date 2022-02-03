@@ -170,4 +170,15 @@ Answer - None of the above - N = 10
 
 Answer - 1 - (0.6)^10
 
+A cube whose faces are colored is split into 1000 small cubes of equal size. The cubes thus obtained are mixed thoroughly.
+The probability that a cube drawn at random will have exactly two colored facs is
+
+1. 0.096
+1. 0.12
+1. 0.104
+1. 0.24
+1. None of the above
+
+Answer - 1 - (8 * 12 / 1000 = 0.096)
+
 
